@@ -2,7 +2,7 @@ export const projectData = [
     {
         img: "/assets/taskmaster.png",
         title: "Task Master",
-        link: "https://taskmaster.space/",
+        link: "https://task-master.space/",
         text: "A collaborative project management tool that handles user authentication, project management, task assignments, team roles, and transactional email.",
     },
     {
