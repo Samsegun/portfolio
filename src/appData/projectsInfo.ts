@@ -1,11 +1,5 @@
 export const projectData = [
     {
-        img: "/assets/taskmanager.png",
-        title: "Task Master",
-        link: "https://task-master.space/",
-        text: "A collaborative project management tool handling user authentication, project management, task assignments, team roles, and transactional email.",
-    },
-    {
         img: "/assets/payslice.png",
         title: "Payslice HQ",
         link: "https://payslicehq.com/",
@@ -48,15 +42,15 @@ export const projectData = [
         text: "A Tracker that provides users information such as IP Address, ISP provider, location and so on. The app also utilizes a map for better visuals about current location of the user.",
     },
     {
-        img: "/assets/weather.jpeg",
-        title: "Open Weather App",
-        link: "https://samsegun-weather-app.netlify.app/",
-        text: "An app that enables users search for different cities around the world, providing current weather conditions, such as temperature, humidity, wind speed and so on.",
-    },
-    {
         img: "/assets/entertainment.png",
         title: "Entertainent App",
         link: "https://samsegun-entertainment-app.netlify.app/",
         text: "This app showcases fictional movies and TV shows. It has a log-in, bookmark, search functionality and some fancy animations.",
+    },
+    {
+        img: "/assets/weather.jpeg",
+        title: "Open Weather App",
+        link: "https://samsegun-weather-app.netlify.app/",
+        text: "An app that enables users search for different cities around the world, providing current weather conditions, such as temperature, humidity, wind speed and so on.",
     },
 ];
