@@ -1,8 +1,8 @@
 import { Analytics } from "@vercel/analytics/react";
 import { Outlet } from "react-router-dom";
+import { SnowOverlay } from "react-snow-overlay";
 import FooterLinks from "./FooterLinks";
 import Header from "./header/header";
-// import { SnowOverlay } from "react-snow-overlay";
 
 const Layout = () => {
     return (
