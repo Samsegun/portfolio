@@ -7,8 +7,8 @@ const Hero = () => {
 
     return (
         <section className="my-[3.75rem] mx-[5%] xl:my-24" ref={scope}>
-            <span className="block opacity-0 w-28 fade">
-                <img src={dp} alt="developer profile" />
+            <span className="block opacity-0 w-28 aspect-square fade">
+                <img src={dp} alt="developer profile" width={456} height={456} />
             </span>
 
             <div className="opacity-0 fade">
